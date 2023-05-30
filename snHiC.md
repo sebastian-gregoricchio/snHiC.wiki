@@ -6,13 +6,15 @@
 ![visits](https://badges.pufler.dev/visits/sebastian-gregoricchio/snHiC)
 ![downloads](https://img.shields.io/github/downloads/sebastian-gregoricchio/snHiC/total.svg)--->
 
+<hr style="border:2px">
 
-# TOC
-  * [Introduction](https://github.com/sebastian-gregoricchio/snHiC.wiki.git)
+1. [Introduction](https://github.com/sebastian-gregoricchio/snHiC.wiki.git)
 
 
 
-------------------------------
+<hr style="border:2px">
+
+<br/><br/>
 
 # Introduction [<img src="https://raw.githubusercontent.com/sebastian-gregoricchio/snHiC/main/resources/snHiC_logo.svg" align="right" height = 150/>](https://sebastian-gregoricchio.github.io/snHiC)
 `snHiC` is a snakemake based end-to-end pipeline to analyze Hi-C data. The input files required to run the pipeline are Paired-End fastq files. The pipeline performs data quality control, normalization and correction. It also includes the possibility to perform grouped analyses (e.g, merging of replicates) besides TAD calling, loops detection and differential compartment analyses. Notability, the latter is performed using `dcHiC`, a recently published method ([A. Chakraborty, *et al.*, Nat. Comm. 2022](https://www.nature.com/articles/s41467-022-34626-6)) that enables more precise and high-resolution differential compartment analyses.
