@@ -11,3 +11,4 @@ Welcome to the Wiki documentation of the `snHiC` pipeline! [<img src="https://ra
 1. [Introduction](https://github.com/sebastian-gregoricchio/snHiC/wiki/1.-Introduction)
 2. [Installation and dependencies](https://github.com/sebastian-gregoricchio/snHiC/wiki/2.-Installation-and-dependencies)
 3. [Run the pipeline](https://github.com/sebastian-gregoricchio/snHiC/wiki/3.-Run-the-pipeline)
+4. [Results structure](https://github.com/sebastian-gregoricchio/snHiC/wiki/4.-Results-structure)
