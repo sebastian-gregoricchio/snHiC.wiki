@@ -8,4 +8,5 @@
 
 Welcome to the Wiki documentation of the `snHiC` pipeline! [<img src="https://raw.githubusercontent.com/sebastian-gregoricchio/snHiC/main/resources/snHiC_logo.svg" align="right" height = 150/>](https://sebastian-gregoricchio.github.io/snHiC)
 
-1. [Introduction](https://github.com/sebastian-gregoricchio/snHiC.wiki.git)
+1. [Introduction](https://github.com/sebastian-gregoricchio/snHiC/wiki/1.-Introduction)
+2. [Installation and dependencies](https://github.com/sebastian-gregoricchio/snHiC/wiki/2.-Installation-and-dependencies)
