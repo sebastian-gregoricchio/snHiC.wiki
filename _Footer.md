@@ -1,0 +1,1 @@
+[![contributors](https://contrib.rocks/image?repo=sebastian-gregoricchio/snHiC)](https://sebastian-gregoricchio.github.io/)
